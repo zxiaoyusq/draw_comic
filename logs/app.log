@@ -1,0 +1,458 @@
+2025-11-17 15:02:24 - app.main - INFO - {"event": "Starting application in development environment", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:02:24.849420Z"}
+2025-11-17 15:02:24 - app.main - INFO - {"event": "Debug mode: True", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:02:24.850390Z"}
+2025-11-17 15:02:24 - app.main - INFO - {"event": "Database: localhost:5432/draw", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:02:24.850390Z"}
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Starting application in development environment", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.528813Z"}
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Debug mode: True", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.529787Z"}
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Database: localhost:5432/draw", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.531734Z"}
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Starting AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.587720Z"}
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - select pg_catalog.version()
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - select current_schema()
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - show standard_conforming_strings
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - CREATE SCHEMA IF NOT EXISTS draw
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [generated in 0.00053s] ()
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Schema draw created or already exists", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.655388Z"}
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [generated in 0.00082s] ('users', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.00345s ago] ('children', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.005494s ago] ('drawings', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.008477s ago] ('ai_analyses', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.01081s ago] ('story_scripts', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.01287s ago] ('animations', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.01482s ago] ('voice_overs', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.01605s ago] ('sms_codes', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - [cached since 0.01714s ago] ('user_tokens', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:05 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Database tables created successfully", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.676061Z"}
+2025-11-17 15:03:05 - app.main - INFO - {"event": "Shutting down AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:05.677627Z"}
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Starting application in development environment", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.743168Z"}
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Debug mode: True", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.743168Z"}
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Database: localhost:5432/draw", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.744141Z"}
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Starting AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.805223Z"}
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - select pg_catalog.version()
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - select current_schema()
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - show standard_conforming_strings
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - CREATE SCHEMA IF NOT EXISTS draw
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [generated in 0.00044s] ()
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Schema draw created or already exists", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.870809Z"}
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [generated in 0.00083s] ('users', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.003381s ago] ('children', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.004568s ago] ('drawings', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.005737s ago] ('ai_analyses', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.007151s ago] ('story_scripts', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.009413s ago] ('animations', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.01122s ago] ('voice_overs', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.0127s ago] ('sms_codes', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - [cached since 0.01484s ago] ('user_tokens', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:03:32 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Database tables created successfully", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.890908Z"}
+2025-11-17 15:03:32 - app.main - INFO - {"event": "Shutting down AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:03:32.892025Z"}
+2025-11-17 15:04:51 - app.main - INFO - {"event": "Starting application in development environment", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:04:51.317569Z"}
+2025-11-17 15:04:51 - app.main - INFO - {"event": "Debug mode: True", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:04:51.317569Z"}
+2025-11-17 15:04:51 - app.main - INFO - {"event": "Database: localhost:5432/draw", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:04:51.318543Z"}
+2025-11-17 15:04:51 - app.main - INFO - {"event": "Starting AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:04:51.377560Z"}
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - select pg_catalog.version()
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - select current_schema()
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - show standard_conforming_strings
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - CREATE SCHEMA IF NOT EXISTS draw
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [generated in 0.00056s] ()
+2025-11-17 15:04:51 - app.main - INFO - {"event": "Schema draw created or already exists", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:04:51.444304Z"}
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [generated in 0.00153s] ('users', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.005235s ago] ('children', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.006904s ago] ('drawings', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.008494s ago] ('ai_analyses', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01006s ago] ('story_scripts', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01184s ago] ('animations', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01385s ago] ('voice_overs', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01541s ago] ('sms_codes', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.0181s ago] ('user_tokens', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:04:51 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:04:51 - app.main - INFO - {"event": "Database tables created successfully", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:04:51.468051Z"}
+2025-11-17 15:05:30 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_150529_ce85ad90-90ad-4e1b-896a-ceeacba881e9.jpg
+2025-11-17 15:05:30 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_150529_ce85ad90-90ad-4e1b-896a-ceeacba881e9.jpg
+2025-11-17 15:05:30 - app.services.drawing - ERROR - {"event": "Upload drawing error: 'file_name' is an invalid keyword argument for Drawing", "logger": "app.services.drawing", "level": "error", "timestamp": "2025-11-17T07:05:30.584406Z"}
+2025-11-17 15:05:30 - app.api.drawings - ERROR - {"event": "Drawing upload error: \u4e0a\u4f20\u7ed8\u753b\u4f5c\u54c1\u5931\u8d25: 'file_name' is an invalid keyword argument for Drawing", "logger": "app.api.drawings", "level": "error", "timestamp": "2025-11-17T07:05:30.584406Z"}
+2025-11-17 15:05:30 - app.core.database - ERROR - {"event": "Database session error: 500: \u4f5c\u54c1\u4e0a\u4f20\u5931\u8d25\uff0c\u8bf7\u7a0d\u540e\u91cd\u8bd5", "logger": "app.core.database", "level": "error", "timestamp": "2025-11-17T07:05:30.585487Z"}
+2025-11-17 15:05:30 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_150530_907f5a91-16e4-42f7-abd7-15d774b90161.jpg
+2025-11-17 15:05:30 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_150530_907f5a91-16e4-42f7-abd7-15d774b90161.jpg
+2025-11-17 15:05:30 - app.services.drawing - ERROR - {"event": "Upload drawing error: 'file_name' is an invalid keyword argument for Drawing", "logger": "app.services.drawing", "level": "error", "timestamp": "2025-11-17T07:05:30.591014Z"}
+2025-11-17 15:05:30 - app.api.drawings - ERROR - {"event": "Drawing upload error: \u4e0a\u4f20\u7ed8\u753b\u4f5c\u54c1\u5931\u8d25: 'file_name' is an invalid keyword argument for Drawing", "logger": "app.api.drawings", "level": "error", "timestamp": "2025-11-17T07:05:30.591548Z"}
+2025-11-17 15:05:30 - app.core.database - ERROR - {"event": "Database session error: 500: \u4f5c\u54c1\u4e0a\u4f20\u5931\u8d25\uff0c\u8bf7\u7a0d\u540e\u91cd\u8bd5", "logger": "app.core.database", "level": "error", "timestamp": "2025-11-17T07:05:30.592095Z"}
+2025-11-17 15:06:51 - app.main - INFO - {"event": "Starting application in development environment", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:06:51.636283Z"}
+2025-11-17 15:06:51 - app.main - INFO - {"event": "Debug mode: True", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:06:51.637257Z"}
+2025-11-17 15:06:51 - app.main - INFO - {"event": "Database: localhost:5432/draw", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:06:51.637257Z"}
+2025-11-17 15:06:51 - app.main - INFO - {"event": "Starting AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:06:51.695246Z"}
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - select pg_catalog.version()
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - select current_schema()
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - show standard_conforming_strings
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - CREATE SCHEMA IF NOT EXISTS draw
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [generated in 0.00055s] ()
+2025-11-17 15:06:51 - app.main - INFO - {"event": "Schema draw created or already exists", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:06:51.863592Z"}
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [generated in 0.00137s] ('users', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.005105s ago] ('children', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.006524s ago] ('drawings', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.007986s ago] ('ai_analyses', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.009495s ago] ('story_scripts', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01094s ago] ('animations', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01275s ago] ('voice_overs', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01403s ago] ('sms_codes', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - [cached since 0.01612s ago] ('user_tokens', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:06:51 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:06:51 - app.main - INFO - {"event": "Database tables created successfully", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:06:51.885108Z"}
+2025-11-17 15:07:31 - app.services.file_service - ERROR - Error creating thumbnail: cannot identify image file <_io.BytesIO object at 0x000002152DE2FBF0>
+2025-11-17 15:07:31 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_150731_bfa1c435-31c3-4d9d-a312-d218b8d63e85.jpg
+2025-11-17 15:07:31 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:07:31 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:07:31 - sqlalchemy.engine.Engine - INFO - [generated in 0.00087s] (1, None, '测试绘画作品', '测试描述', './uploads\\drawing_20251117_150731_bfa1c435-31c3-4d9d-a312-d218b8d63e85.jpg', None, None, 18, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 7, 31, 496690), None)
+2025-11-17 15:07:31 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:07:31 - app.services.drawing - ERROR - {"event": "Upload drawing error: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.ForeignKeyViolationError'>: \u63d2\u5165\u6216\u66f4\u65b0\u8868 \"drawings\" \u8fdd\u53cd\u5916\u952e\u7ea6\u675f \"drawings_user_id_fkey\"\nDETAIL:  \u952e\u503c\u5bf9(user_id)=(1)\u6ca1\u6709\u5728\u8868\"users\"\u4e2d\u51fa\u73b0.\n[SQL: INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id]\n[parameters: (1, None, '\u6d4b\u8bd5\u7ed8\u753b\u4f5c\u54c1', '\u6d4b\u8bd5\u63cf\u8ff0', './uploads\\\\drawing_20251117_150731_bfa1c435-31c3-4d9d-a312-d218b8d63e85.jpg', None, None, 18, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 7, 31, 496690), None)]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)", "logger": "app.services.drawing", "level": "error", "timestamp": "2025-11-17T07:07:31.583692Z"}
+2025-11-17 15:07:31 - app.api.drawings - ERROR - {"event": "Drawing upload error: \u4e0a\u4f20\u7ed8\u753b\u4f5c\u54c1\u5931\u8d25: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityError) <class 'asyncpg.exceptions.ForeignKeyViolationError'>: \u63d2\u5165\u6216\u66f4\u65b0\u8868 \"drawings\" \u8fdd\u53cd\u5916\u952e\u7ea6\u675f \"drawings_user_id_fkey\"\nDETAIL:  \u952e\u503c\u5bf9(user_id)=(1)\u6ca1\u6709\u5728\u8868\"users\"\u4e2d\u51fa\u73b0.\n[SQL: INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id]\n[parameters: (1, None, '\u6d4b\u8bd5\u7ed8\u753b\u4f5c\u54c1', '\u6d4b\u8bd5\u63cf\u8ff0', './uploads\\\\drawing_20251117_150731_bfa1c435-31c3-4d9d-a312-d218b8d63e85.jpg', None, None, 18, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 7, 31, 496690), None)]\n(Background on this error at: https://sqlalche.me/e/20/gkpj)", "logger": "app.api.drawings", "level": "error", "timestamp": "2025-11-17T07:07:31.584666Z"}
+2025-11-17 15:07:31 - app.core.database - ERROR - {"event": "Database session error: 500: \u4f5c\u54c1\u4e0a\u4f20\u5931\u8d25\uff0c\u8bf7\u7a0d\u540e\u91cd\u8bd5", "logger": "app.core.database", "level": "error", "timestamp": "2025-11-17T07:07:31.585209Z"}
+2025-11-17 15:09:19 - app.services.file_service - ERROR - Error creating thumbnail: cannot identify image file <_io.BytesIO object at 0x000002152F017420>
+2025-11-17 15:09:19 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_150919_cb4833e9-972d-44da-beed-097c685503c8.jpg
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - [cached since 107.9s ago] (1, None, '测试绘画作品', '测试描述', './uploads\\drawing_20251117_150919_cb4833e9-972d-44da-beed-097c685503c8.jpg', None, None, 18, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 9, 19, 424087), None)
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - [generated in 0.00045s] (2,)
+2025-11-17 15:09:19 - app.api.drawings - INFO - {"drawing_id": 2, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:09:19.434494Z"}
+2025-11-17 15:09:19 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:09:22 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:09:22 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:09:22 - sqlalchemy.engine.Engine - INFO - [generated in 0.00264s] (2,)
+2025-11-17 15:09:22 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-11-17 15:09:22 - openai._base_client - INFO - Retrying request to /chat/completions in 0.383188 seconds
+2025-11-17 15:09:22 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-11-17 15:09:22 - openai._base_client - INFO - Retrying request to /chat/completions in 0.830469 seconds
+2025-11-17 15:09:23 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-11-17 15:09:23 - app.services.ai_service - ERROR - Error analyzing drawing: Error code: 500 - {'error': {'message': 'error counting image token, media index[0], original data[data:image/jpeg;base64,dGVzdCBpbWFnZSBjb250ZW50], err: fail to decode image config(webp): riff: missing RIFF chunk header (request id: 20251117150925568889144z5xtYbJQ) (request id: 2025111715092558077498705154566)', 'type': 'new_api_error', 'param': '', 'code': 'count_token_failed'}}
+2025-11-17 15:09:23 - app.services.ai_service - INFO - Using default analysis due to AI parsing failure
+2025-11-17 15:09:23 - app.services.drawing - ERROR - {"event": "AI analysis error: 'analysis_type' is an invalid keyword argument for AIAnalysis", "logger": "app.services.drawing", "level": "error", "timestamp": "2025-11-17T07:09:23.759706Z"}
+2025-11-17 15:09:23 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:09:23 - app.api.drawings - ERROR - {"drawing_id": 2, "event": "AI analysis start error: AI\u5206\u6790\u5931\u8d25: 'analysis_type' is an invalid keyword argument for AIAnalysis", "logger": "app.api.drawings", "level": "error", "timestamp": "2025-11-17T07:09:23.761351Z"}
+2025-11-17 15:09:23 - app.core.database - ERROR - {"event": "Database session error: 500: AI\u5206\u6790\u542f\u52a8\u5931\u8d25\uff0c\u8bf7\u7a0d\u540e\u91cd\u8bd5", "logger": "app.core.database", "level": "error", "timestamp": "2025-11-17T07:09:23.761905Z"}
+2025-11-17 15:09:51 - app.services.file_service - ERROR - Error creating thumbnail: cannot identify image file <_io.BytesIO object at 0x000002152DCB00E0>
+2025-11-17 15:09:51 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_150951_5bd243df-606e-42ee-a76c-6442a1cd6d72.jpg
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - [cached since 140.2s ago] (1, None, '测试绘画作品', '测试描述', './uploads\\drawing_20251117_150951_5bd243df-606e-42ee-a76c-6442a1cd6d72.jpg', None, None, 18, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 9, 51, 723319), None)
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - [cached since 32.3s ago] (3,)
+2025-11-17 15:09:51 - app.api.drawings - INFO - {"drawing_id": 3, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:09:51.737680Z"}
+2025-11-17 15:09:51 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:09:54 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:09:54 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:09:54 - sqlalchemy.engine.Engine - INFO - [cached since 32.3s ago] (3,)
+2025-11-17 15:09:54 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-11-17 15:09:54 - openai._base_client - INFO - Retrying request to /chat/completions in 0.488410 seconds
+2025-11-17 15:09:55 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-11-17 15:09:55 - openai._base_client - INFO - Retrying request to /chat/completions in 0.883726 seconds
+2025-11-17 15:09:56 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 500 Internal Server Error"
+2025-11-17 15:09:56 - app.services.ai_service - ERROR - Error analyzing drawing: Error code: 500 - {'error': {'message': 'error counting image token, media index[0], original data[data:image/jpeg;base64,dGVzdCBpbWFnZSBjb250ZW50], err: fail to decode image config(webp): riff: missing RIFF chunk header (request id: 202511171509579678151951DhSZUjH) (request id: 2025111715095797993278641348825)', 'type': 'new_api_error', 'param': '', 'code': 'count_token_failed'}}
+2025-11-17 15:09:56 - app.services.ai_service - INFO - Using default analysis due to AI parsing failure
+2025-11-17 15:09:56 - app.services.drawing - ERROR - {"event": "AI analysis error: 'analysis_type' is an invalid keyword argument for AIAnalysis", "logger": "app.services.drawing", "level": "error", "timestamp": "2025-11-17T07:09:56.160740Z"}
+2025-11-17 15:09:56 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:09:56 - app.api.drawings - ERROR - {"drawing_id": 3, "event": "AI analysis start error: AI\u5206\u6790\u5931\u8d25: 'analysis_type' is an invalid keyword argument for AIAnalysis", "logger": "app.api.drawings", "level": "error", "timestamp": "2025-11-17T07:09:56.165526Z"}
+2025-11-17 15:09:56 - app.core.database - ERROR - {"event": "Database session error: 500: AI\u5206\u6790\u542f\u52a8\u5931\u8d25\uff0c\u8bf7\u7a0d\u540e\u91cd\u8bd5", "logger": "app.core.database", "level": "error", "timestamp": "2025-11-17T07:09:56.168897Z"}
+2025-11-17 15:11:31 - app.main - INFO - {"event": "Starting application in development environment", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:11:31.600739Z"}
+2025-11-17 15:11:31 - app.main - INFO - {"event": "Debug mode: True", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:11:31.600739Z"}
+2025-11-17 15:11:31 - app.main - INFO - {"event": "Database: localhost:5432/draw", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:11:31.601715Z"}
+2025-11-17 15:11:31 - app.main - INFO - {"event": "Starting AI Children Drawing Backend Service", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:11:31.658953Z"}
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - select pg_catalog.version()
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - select current_schema()
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - show standard_conforming_strings
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - CREATE SCHEMA IF NOT EXISTS draw
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [generated in 0.00049s] ()
+2025-11-17 15:11:31 - app.main - INFO - {"event": "Schema draw created or already exists", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:11:31.722716Z"}
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [generated in 0.00059s] ('users', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.003292s ago] ('children', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.004621s ago] ('drawings', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.005804s ago] ('ai_analyses', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.007115s ago] ('story_scripts', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.008477s ago] ('animations', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.01098s ago] ('voice_overs', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.01251s ago] ('sms_codes', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_namespace.nspname = $7::VARCHAR
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - [cached since 0.01371s ago] ('user_tokens', 'r', 'p', 'f', 'v', 'm', 'draw')
+2025-11-17 15:11:31 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:11:31 - app.main - INFO - {"event": "Database tables created successfully", "logger": "app.main", "level": "info", "timestamp": "2025-11-17T07:11:31.740629Z"}
+2025-11-17 15:11:43 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_151143_29ad5d87-3595-495e-8c66-97b541dfcbe4.jpg
+2025-11-17 15:11:43 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_151143_29ad5d87-3595-495e-8c66-97b541dfcbe4.png
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - [generated in 0.00082s] (1, None, '测试绘画作品', '测试描述', './uploads\\drawing_20251117_151143_29ad5d87-3595-495e-8c66-97b541dfcbe4.png', None, None, 1263, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 11, 43, 458316), None)
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - [generated in 0.00081s] (4,)
+2025-11-17 15:11:43 - app.api.drawings - INFO - {"drawing_id": 4, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:11:43.487603Z"}
+2025-11-17 15:11:43 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:11:46 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:11:46 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:11:46 - sqlalchemy.engine.Engine - INFO - [generated in 0.00069s] (4,)
+2025-11-17 15:11:55 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-17 15:11:55 - app.services.ai_service - INFO - Successfully analyzed drawing for 5-year-old child
+2025-11-17 15:11:55 - sqlalchemy.engine.Engine - INFO - UPDATE draw.drawings SET status=$1::VARCHAR, updated_at=now() WHERE draw.drawings.id = $2::INTEGER
+2025-11-17 15:11:55 - sqlalchemy.engine.Engine - INFO - [generated in 0.00035s] ('analyzed', 4)
+2025-11-17 15:11:55 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.ai_analyses (drawing_id, characters, scenes, style, analysis_version, processing_time, confidence_score, created_at, updated_at) VALUES ($1::INTEGER, $2::JSON, $3::JSON, $4::VARCHAR, $5::VARCHAR, $6::NUMERIC(10, 3), $7::NUMERIC(5, 4), $8::TIMESTAMP WITH TIME ZONE, $9::TIMESTAMP WITH TIME ZONE) RETURNING draw.ai_analyses.id
+2025-11-17 15:11:55 - sqlalchemy.engine.Engine - INFO - [generated in 0.00054s] (4, '[{"name": "Sunny", "description": "A cheerful sun who loves to make the day bright.", "personality": "Joyful, energetic, caring", "appearance": ["Yel ... (160 characters truncated) ... ": "Welcoming, protective, gentle", "appearance": ["Blue square body", "Red triangle roof", "Brown square window"], "emotions": ["Content", "Safe"]}]', '[{"setting": "A grassy yard with a bright sun and a colorful house", "time_of_day": "Morning", "mood": "Cheerful and peaceful", "key_elements": ["House", "Sun", "Grass"], "background_description": "Simple white sky, bright yellow sun in the top corner, green grass lines at the bottom"}]', 'character_scene_analysis', None, None, None, datetime.datetime(2025, 11, 17, 15, 11, 55, 338256), None)
+2025-11-17 15:11:55 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:11:55 - app.api.drawings - INFO - {"drawing_id": 4, "task_id": "bce2d503-4ee1-4cc8-9258-da23a8d7cda3", "event": "AI analysis started", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:11:55.407519Z"}
+2025-11-17 15:12:27 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_151226_a9ec3ee5-8385-4f0e-a7d5-5b70f5f0ae57.jpg
+2025-11-17 15:12:27 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_151226_a9ec3ee5-8385-4f0e-a7d5-5b70f5f0ae57.jpg
+2025-11-17 15:12:27 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_151227_721f0338-a80b-4079-9432-73dd648638b5.jpg
+2025-11-17 15:12:27 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_151227_721f0338-a80b-4079-9432-73dd648638b5.jpg
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - [cached since 44.04s ago] (1, None, '儿童绘画作品', 'AI识别测试', './uploads\\drawing_20251117_151226_a9ec3ee5-8385-4f0e-a7d5-5b70f5f0ae57.jpg', None, None, 36432, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 12, 27, 508338), None)
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - [cached since 44.04s ago] (5,)
+2025-11-17 15:12:27 - app.api.drawings - INFO - {"drawing_id": 5, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:12:27.525688Z"}
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - [cached since 44.1s ago] (1, None, '儿童绘画作品', 'AI识别测试', './uploads\\drawing_20251117_151227_721f0338-a80b-4079-9432-73dd648638b5.jpg', None, None, 36432, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 12, 27, 513811), None)
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - [cached since 44.09s ago] (6,)
+2025-11-17 15:12:27 - app.api.drawings - INFO - {"drawing_id": 6, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:12:27.579082Z"}
+2025-11-17 15:12:27 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:13:00 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_151259_912f9898-3d0d-4024-a006-cbcbe420f73f.jpg
+2025-11-17 15:13:00 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_151259_912f9898-3d0d-4024-a006-cbcbe420f73f.jpg
+2025-11-17 15:13:00 - app.services.file_service - INFO - Created thumbnail: thumb_drawing_20251117_151300_0fbea62d-3444-478b-ae43-65dd99563c64.jpg
+2025-11-17 15:13:00 - app.services.file_service - INFO - Successfully saved file: drawing_20251117_151300_0fbea62d-3444-478b-ae43-65dd99563c64.jpg
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - [cached since 76.84s ago] (1, None, '儿童绘画作品', 'AI识别测试', './uploads\\drawing_20251117_151300_0fbea62d-3444-478b-ae43-65dd99563c64.jpg', None, None, 36432, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 13, 0, 313131), None)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.drawings (user_id, child_id, title, description, image_url, image_width, image_height, file_size, file_format, status, created_at, updated_at) VALUES ($1::INTEGER, $2::INTEGER, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::INTEGER, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::VARCHAR, $11::TIMESTAMP WITH TIME ZONE, $12::TIMESTAMP WITH TIME ZONE) RETURNING draw.drawings.id
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - [cached since 76.84s ago] (1, None, '儿童绘画作品', 'AI识别测试', './uploads\\drawing_20251117_151259_912f9898-3d0d-4024-a006-cbcbe420f73f.jpg', None, None, 36432, 'jpg', 'uploaded', datetime.datetime(2025, 11, 17, 15, 13, 0, 307738), None)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - [cached since 76.84s ago] (7,)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - [cached since 76.84s ago] (8,)
+2025-11-17 15:13:00 - app.api.drawings - INFO - {"drawing_id": 7, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:13:00.326291Z"}
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:13:00 - app.api.drawings - INFO - {"drawing_id": 8, "event": "Drawing uploaded successfully", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:13:00.328392Z"}
+2025-11-17 15:13:00 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:13:01 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:01 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:13:01 - sqlalchemy.engine.Engine - INFO - [cached since 74.79s ago] (7,)
+2025-11-17 15:13:10 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-17 15:13:10 - app.services.ai_service - INFO - Successfully analyzed drawing for 5-year-old child
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - UPDATE draw.drawings SET status=$1::VARCHAR, updated_at=now() WHERE draw.drawings.id = $2::INTEGER
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - [cached since 75.37s ago] ('analyzed', 7)
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.ai_analyses (drawing_id, characters, scenes, style, analysis_version, processing_time, confidence_score, created_at, updated_at) VALUES ($1::INTEGER, $2::JSON, $3::JSON, $4::VARCHAR, $5::VARCHAR, $6::NUMERIC(10, 3), $7::NUMERIC(5, 4), $8::TIMESTAMP WITH TIME ZONE, $9::TIMESTAMP WITH TIME ZONE) RETURNING draw.ai_analyses.id
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - [cached since 75.37s ago] (7, '[{"name": "Hearty", "description": "A friendly heart character who loves to play and help others.", "personality": "Kind, caring, enthusiastic", "app ... (216 characters truncated) ... rsonality": "Playful, energetic, curious", "appearance": ["Blue gamepad shape", "White buttons", "Animated eyes"], "emotions": ["Joy", "Curiosity"]}]', '[{"setting": "A magical playground where games and kindness come alive", "time_of_day": "Daytime", "mood": "Cheerful and welcoming", "key_elements":  ... (42 characters truncated) ... t colors", "Friendly atmosphere"], "background_description": "A bright, open space with playful shapes, soft clouds, and smiling faces everywhere."}]', 'character_scene_analysis', None, None, None, datetime.datetime(2025, 11, 17, 15, 13, 10, 710880), None)
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - SELECT draw.drawings.id, draw.drawings.user_id, draw.drawings.child_id, draw.drawings.title, draw.drawings.description, draw.drawings.image_url, draw.drawings.image_width, draw.drawings.image_height, draw.drawings.file_size, draw.drawings.file_format, draw.drawings.status, draw.drawings.created_at, draw.drawings.updated_at 
+FROM draw.drawings 
+WHERE draw.drawings.id = $1::INTEGER
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - [cached since 84.25s ago] (8,)
+2025-11-17 15:13:10 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:13:10 - app.api.drawings - INFO - {"drawing_id": 7, "task_id": "603f1d88-0dc4-47b9-a144-9cdbb3543435", "event": "AI analysis started", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:13:10.729463Z"}
+2025-11-17 15:13:17 - httpx - INFO - HTTP Request: POST https://yaiapix.ymxmht.cn/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-17 15:13:17 - app.services.ai_service - INFO - Successfully analyzed drawing for 5-year-old child
+2025-11-17 15:13:17 - sqlalchemy.engine.Engine - INFO - UPDATE draw.drawings SET status=$1::VARCHAR, updated_at=now() WHERE draw.drawings.id = $2::INTEGER
+2025-11-17 15:13:17 - sqlalchemy.engine.Engine - INFO - [cached since 82.34s ago] ('analyzed', 8)
+2025-11-17 15:13:17 - sqlalchemy.engine.Engine - INFO - INSERT INTO draw.ai_analyses (drawing_id, characters, scenes, style, analysis_version, processing_time, confidence_score, created_at, updated_at) VALUES ($1::INTEGER, $2::JSON, $3::JSON, $4::VARCHAR, $5::VARCHAR, $6::NUMERIC(10, 3), $7::NUMERIC(5, 4), $8::TIMESTAMP WITH TIME ZONE, $9::TIMESTAMP WITH TIME ZONE) RETURNING draw.ai_analyses.id
+2025-11-17 15:13:17 - sqlalchemy.engine.Engine - INFO - [cached since 82.34s ago] (8, '[{"name": "Heart Controller", "description": "A friendly character shaped like a heart and a video game controller combined.", "personality": "Kind,  ... (3 characters truncated) ... yful, helpful", "appearance": ["Red heart", "Blue game controller with white buttons", "Cheerful face"], "emotions": ["Happy", "Excited", "Caring"]}]', '[{"setting": "A colorful digital playground where games help people feel happy and connected.", "time_of_day": "Daytime", "mood": "Joyful and positiv ... (65 characters truncated) ...  writing", "Playful design"], "background_description": "The background is simple and white, making the main symbols stand out and feel welcoming."}]', 'character_scene_analysis', None, None, None, datetime.datetime(2025, 11, 17, 15, 13, 17, 679187), None)
+2025-11-17 15:13:18 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:18 - sqlalchemy.engine.Engine - INFO - SELECT draw.ai_analyses.id, draw.ai_analyses.drawing_id, draw.ai_analyses.characters, draw.ai_analyses.scenes, draw.ai_analyses.objects, draw.ai_analyses.colors, draw.ai_analyses.style, draw.ai_analyses.emotions, draw.ai_analyses.analysis_version, draw.ai_analyses.processing_time, draw.ai_analyses.confidence_score, draw.ai_analyses.created_at, draw.ai_analyses.updated_at 
+FROM draw.ai_analyses 
+WHERE draw.ai_analyses.drawing_id = $1::INTEGER ORDER BY draw.ai_analyses.created_at DESC
+2025-11-17 15:13:18 - sqlalchemy.engine.Engine - INFO - [generated in 0.00072s] (7,)
+2025-11-17 15:13:18 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-11-17 15:13:18 - app.api.drawings - INFO - {"drawing_id": 8, "task_id": "3862bd11-e4c9-46bf-8f40-0418d324a106", "event": "AI analysis started", "logger": "app.api.drawings", "level": "info", "timestamp": "2025-11-17T07:13:18.631831Z"}
+2025-11-17 15:13:19 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-11-17 15:13:19 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-11-17 15:13:19 - sqlalchemy.engine.Engine - INFO - SELECT draw.ai_analyses.id, draw.ai_analyses.drawing_id, draw.ai_analyses.characters, draw.ai_analyses.scenes, draw.ai_analyses.objects, draw.ai_analyses.colors, draw.ai_analyses.style, draw.ai_analyses.emotions, draw.ai_analyses.analysis_version, draw.ai_analyses.processing_time, draw.ai_analyses.confidence_score, draw.ai_analyses.created_at, draw.ai_analyses.updated_at 
+FROM draw.ai_analyses 
+WHERE draw.ai_analyses.drawing_id = $1::INTEGER ORDER BY draw.ai_analyses.created_at DESC
+2025-11-17 15:13:19 - sqlalchemy.engine.Engine - INFO - [cached since 1.011s ago] (8,)
+2025-11-17 15:13:19 - sqlalchemy.engine.Engine - INFO - ROLLBACK
